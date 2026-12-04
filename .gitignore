@@ -29,3 +29,6 @@ Thumbs.db
 desktop.ini
 .idea/
 *.swp
+
+# Configuracion local de Claude
+.claude/

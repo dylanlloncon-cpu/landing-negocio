@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="es-CL">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amasandería Doña Rosa · Pan amasado en Maipú</title>
+    <meta
+      name="description"
+      content="Marraquetas, hallullas, pan amasado y empanadas hechos a mano en Maipú. Revisa a qué hora sale el pan y haz tu pedido por WhatsApp."
+    />
+    <meta property="og:title" content="Amasandería Doña Rosa · Pan amasado en Maipú" />
+    <meta property="og:description" content="Pan recién salido del horno a las 7:00, 12:00 y 18:00. Pedidos por WhatsApp." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CL" />
+    <meta name="theme-color" content="#23362F" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥖</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Figtree:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body class="bg-tiza text-pizarra font-sans antialiased">
+    <a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-hallulla focus:px-4 focus:py-2 focus:rounded">Saltar al contenido</a>
+
+    <header class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-5">
+      <a href="#" class="leading-tight">
+        <span class="block text-xl font-extrabold tracking-tight">Doña Rosa</span>
+        <span class="block text-sm text-pizarra/70">Amasandería desde 1994</span>
+      </a>
+      <nav aria-label="Principal" class="hidden gap-7 text-[15px] font-medium md:flex">
+        <a class="link" href="#productos">Productos</a>
+        <a class="link" href="#encargos">Encargos</a>
+        <a class="link" href="#horario">Horario y dirección</a>
+      </nav>
+      <a data-wa class="btn-wa hidden sm:inline-flex" href="#">Pedir por WhatsApp</a>
+    </header>
+
+    <main id="contenido">
+      <!-- Hero: el texto a la izquierda, la pizarra de hornadas a la derecha -->
+      <section class="mx-auto grid max-w-6xl items-center gap-12 px-5 pt-6 pb-20 md:grid-cols-[1.05fr_1fr] md:pt-12">
+        <div>
+          <h1 class="text-[2.6rem] leading-[1.05] font-extrabold tracking-tight text-balance sm:text-6xl" data-lema></h1>
+          <p class="mt-6 max-w-[46ch] text-lg leading-relaxed text-pizarra/80" data-descripcion></p>
+          <div class="mt-8 flex flex-wrap gap-3" data-cta-hero>
+            <a data-wa class="btn-wa" href="#">Pedir por WhatsApp</a>
+            <a class="btn-sec" href="#horario">Cómo llegar</a>
+          </div>
+          <p class="mt-6 text-[15px] font-medium" data-estado></p>
+        </div>
+
+        <figure class="pizarra" aria-labelledby="pizarra-titulo">
+          <h2 id="pizarra-titulo" class="font-tiza text-4xl">Hoy en el horno</h2>
+          <p class="font-tiza mt-1 text-2xl text-hallulla" data-proxima aria-live="polite"></p>
+          <ol class="mt-4 flex gap-6 font-tiza text-3xl" data-hornadas></ol>
+          <hr class="my-5 border-t-2 border-dashed border-tiza/25" />
+          <ul class="space-y-1.5 font-tiza text-[1.7rem]" data-pizarra-precios></ul>
+        </figure>
+      </section>
+
+      <!-- Productos: lista de precios como en el mesón -->
+      <section id="productos" class="bg-white/60 py-20">
+        <div class="mx-auto max-w-6xl px-5">
+          <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Lo que sale del horno</h2>
+          <p class="mt-3 max-w-[60ch] text-pizarra/75">Precios de mesón, con IVA incluido. Lo que se acaba, se acaba: si vienes tarde, avísanos por WhatsApp y te guardamos.</p>
+          <ul class="mt-10 grid gap-x-16 gap-y-4 md:grid-cols-2" data-productos></ul>
+        </div>
+      </section>
+
+      <!-- Encargos: proceso de 3 pasos (es una secuencia real) -->
+      <section id="encargos" class="mx-auto max-w-6xl px-5 py-20">
+        <div class="grid gap-12 md:grid-cols-[1fr_1.2fr]">
+          <div>
+            <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Encargos para tu evento</h2>
+            <ul class="mt-5 space-y-2 text-pizarra/80" data-encargos></ul>
+          </div>
+          <ol class="space-y-6">
+            <li class="paso"><span class="paso-n">1</span><div><h3 class="font-bold">Cuéntanos qué necesitas</h3><p class="text-pizarra/75">Escríbenos por WhatsApp con la cantidad y el día del evento.</p></div></li>
+            <li class="paso"><span class="paso-n">2</span><div><h3 class="font-bold">Te confirmamos precio y hora</h3><p class="text-pizarra/75">Respondemos el mismo día. Para kuchen y tortas pedimos 48 horas.</p></div></li>
+            <li class="paso"><span class="paso-n">3</span><div><h3 class="font-bold">Retiras en el local</h3><p class="text-pizarra/75">Calientito y listo, en la hornada que elijas.</p></div></li>
+          </ol>
+        </div>
+        <a data-wa data-wa-texto="Hola Doña Rosa, quiero hacer un encargo para un evento:" class="btn-wa mt-10" href="#">Hacer un encargo</a>
+      </section>
+
+      <!-- Horario y ubicación -->
+      <section id="horario" class="bg-pizarra py-20 text-tiza">
+        <div class="mx-auto grid max-w-6xl gap-12 px-5 md:grid-cols-2">
+          <div>
+            <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Horario y dirección</h2>
+            <p class="mt-3 text-tiza/80" data-direccion></p>
+            <table class="mt-8 w-full max-w-md text-left">
+              <caption class="sr-only">Horario de atención</caption>
+              <tbody data-horario></tbody>
+            </table>
+          </div>
+          <iframe
+            data-mapa
+            title="Mapa de ubicación de la amasandería"
+            class="h-80 w-full rounded-lg border-0 md:h-full md:min-h-96"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </section>
+    </main>
+
+    <footer class="mx-auto max-w-6xl px-5 py-10 text-sm text-pizarra/70">
+      <p><strong>Negocio ficticio.</strong> Proyecto de portafolio hecho por <a class="link" href="https://github.com/dylanlloncon-cpu">Dylan Llon</a>. ¿Quieres una página así para tu negocio? Escríbeme.</p>
+    </footer>
+
+    <!-- Botón flotante en celulares -->
+    <a data-wa data-flotante class="btn-wa fixed right-4 bottom-4 z-40 shadow-lg transition-opacity duration-200 sm:hidden" href="#">Pedir por WhatsApp</a>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
