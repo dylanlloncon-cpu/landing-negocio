@@ -32,3 +32,4 @@ desktop.ini
 
 # Configuracion local de Claude
 .claude/
+.vercel
