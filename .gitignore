@@ -1,0 +1,31 @@
+# Dependencias
+node_modules/
+.pnp*
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Builds
+dist/
+build/
+.next/
+out/
+.astro/
+.vercel/
+
+# Variables de entorno (NUNCA subir claves)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+*.swp
